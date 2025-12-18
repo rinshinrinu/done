@@ -205,7 +205,7 @@ const Landing = () => {
 
         {/* Features */}
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-20">
-          <Card className="paper-card border-vintage-ink-faded text-center p-8 hover:scale-105 transition-transform">
+          <Card className="paper-card bg-vintage-paper-light border-vintage-ink-faded text-center p-8 hover:scale-105 transition-transform">
             <CardHeader>
               <div className="mx-auto mb-4 w-16 h-16 rounded-full bg-vintage-botanical/20 flex items-center justify-center">
                 <BookOpen className="h-8 w-8 text-vintage-botanical" />
@@ -219,7 +219,7 @@ const Landing = () => {
             </CardContent>
           </Card>
 
-          <Card className="paper-card border-vintage-ink-faded text-center p-8 hover:scale-105 transition-transform">
+          <Card className="paper-card bg-vintage-paper-light border-vintage-ink-faded text-center p-8 hover:scale-105 transition-transform">
             <CardHeader>
               <div className="mx-auto mb-4 w-16 h-16 rounded-full bg-vintage-wax/20 flex items-center justify-center">
                 <Feather className="h-8 w-8 text-vintage-wax" />
@@ -233,7 +233,7 @@ const Landing = () => {
             </CardContent>
           </Card>
 
-          <Card className="paper-card border-vintage-ink-faded text-center p-8 hover:scale-105 transition-transform">
+          <Card className="paper-card bg-vintage-paper-light border-vintage-ink-faded text-center p-8 hover:scale-105 transition-transform">
             <CardHeader>
               <div className="mx-auto mb-4 w-16 h-16 rounded-full bg-vintage-gold/20 flex items-center justify-center">
                 <Globe className="h-8 w-8 text-vintage-gold" />
