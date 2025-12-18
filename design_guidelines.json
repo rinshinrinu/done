@@ -1,0 +1,141 @@
+{
+  "identity": {
+    "name": "The Antiquarian's Desk",
+    "tone": "Nostalgic, Tactile, Intimate, Slow-Living",
+    "core_philosophy": "Digital skeuomorphism done right. Every interaction should feel like touching paper or ink."
+  },
+  "typography": {
+    "font_families": {
+      "heading": "Playfair Display, serif",
+      "body": "Libre Franklin, sans-serif",
+      "handwriting": "Patrick Hand, cursive",
+      "accent": "Just Another Hand, cursive"
+    },
+    "import_url": "https://fonts.googleapis.com/css2?family=Just+Another+Hand&family=Libre+Franklin:wght@300;400;500;600&family=Patrick+Hand&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap",
+    "usage_rules": {
+      "headings": "Use 'Playfair Display' for all major titles. Italicize key words for emphasis.",
+      "body": "Use 'Libre Franklin' for UI elements (buttons, settings, forms) to ensure usability.",
+      "journal_entries": "Use 'Patrick Hand' for user-generated content and journal entries. Size should be at least 18px for readability.",
+      "stamps_labels": "Use 'Just Another Hand' for decorative stamps, dates, or 'handwritten' margin notes."
+    }
+  },
+  "colors": {
+    "palette": {
+      "paper": {
+        "base": "#F2EADF",
+        "light": "#FFFCF5",
+        "dark": "#E6DCC8",
+        "texture_overlay": "rgba(242, 234, 223, 0.9)"
+      },
+      "ink": {
+        "primary": "#2C1A1D",
+        "secondary": "#4A3B32",
+        "faded": "#8C7B70"
+      },
+      "accents": {
+        "leather": "#8B4513",
+        "botanical": "#556B2F",
+        "wax_red": "#A63A3A",
+        "gold": "#C5A059"
+      },
+      "system": {
+        "error": "#A63A3A",
+        "success": "#556B2F",
+        "warning": "#C5A059"
+      }
+    },
+    "tailwind_config_extension": {
+      "colors": {
+        "vintage": {
+          "paper": "#F2EADF",
+          "paper-light": "#FFFCF5",
+          "ink": "#2C1A1D",
+          "ink-faded": "#8C7B70",
+          "leather": "#8B4513",
+          "botanical": "#556B2F",
+          "wax": "#A63A3A"
+        }
+      }
+    }
+  },
+  "visual_enhancers": {
+    "textures": {
+      "paper_grain": "url('https://images.unsplash.com/photo-1706271952285-01b5e3fc2d78?q=80&w=200&auto=format&fit=crop')",
+      "leather": "url('https://images.unsplash.com/photo-1586709923497-d64126ad2d44?q=80&w=200&auto=format&fit=crop')"
+    },
+    "css_effects": {
+      "paper_shadow": "box-shadow: 1px 1px 2px rgba(0,0,0,0.05), 2px 2px 4px rgba(0,0,0,0.05), 4px 4px 8px rgba(0,0,0,0.05);",
+      "ink_bleed": "text-shadow: 0 0 1px rgba(44, 26, 29, 0.1);",
+      "torn_edge": "mask-image: linear-gradient(to bottom, black calc(100% - 10px), transparent 100%); /* Simplified, use SVG for real torn edge */"
+    },
+    "decorations": {
+      "stamps": "Use circular borders with 'Just Another Hand' font and rotated text.",
+      "tape": "Semi-transparent rectangles (opacity 0.8) with jagged edges."
+    }
+  },
+  "layout_strategies": {
+    "journal_view": "Two-column layout on desktop (Open Book), Single column on mobile (Notepad).",
+    "gallery": "Masonry grid (Pinterest style) but with 'pinned' paper aesthetics.",
+    "dashboard": "Wooden desk background with 'objects' (journals, pens, inkwells) acting as navigation."
+  },
+  "components": {
+    "buttons": {
+      "primary": "Solid 'Ink' color (#2C1A1D) with 'Paper' text. Rounded corners (hand-drawn feel).",
+      "secondary": "Outline style with 'Ink' border. Background transparent.",
+      "ghost": "Text only, underlined with a 'scribble' SVG."
+    },
+    "cards": {
+      "journal_page": "White/Cream background, subtle grain texture, drop shadow, maybe a 'tape' element on top center."
+    },
+    "inputs": {
+      "style": "Underlined only (no box). Background transparent. Font: 'Patrick Hand' when typing."
+    }
+  },
+  "image_urls": {
+    "textures": [
+      {
+        "url": "https://images.unsplash.com/photo-1706271952285-01b5e3fc2d78?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwyfHxvbGQlMjBwYXJjaG1lbnQlMjBwYXBlciUyMHRleHR1cmUlMjB2aW50YWdlJTIwcGFwZXIlMjBiYWNrZ3JvdW5kJTIwbGVhdGhlciUyMGJvb2slMjBjb3ZlciUyMHRleHR1cmV8ZW58MHx8fHwxNzY2MDgxNTAzfDA&ixlib=rb-4.1.0&q=85",
+        "category": "background_texture",
+        "description": "Wrinkled packing paper, good for overlay"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1586709923497-d64126ad2d44?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxvbGQlMjBwYXJjaG1lbnQlMjBwYXBlciUyMHRleHR1cmUlMjB2aW50YWdlJTIwcGFwZXIlMjBiYWNrZ3JvdW5kJTIwbGVhdGhlciUyMGJvb2slMjBjb3ZlciUyMHRleHR1cmV8ZW58MHx8fHwxNzY2MDgxNTAzfDA&ixlib=rb-4.1.0&q=85",
+        "category": "texture",
+        "description": "Dark wood/leather texture for dashboard background"
+      }
+    ],
+    "decorations": [
+      {
+        "url": "https://images.unsplash.com/photo-1706931333738-87738429e35b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwyfHx2aW50YWdlJTIwcG9zdGFnZSUyMHN0YW1wcyUyMGRyaWVkJTIwcHJlc3NlZCUyMGZsb3dlcnMlMjB3YXglMjBzZWFsJTIwc3RhbXAlMjB2aW50YWdlJTIwYm90YW5pY2FsJTIwaWxsdXN0cmF0aW9ufGVufDB8fHx8MTc2NjA4MTUwNXww&ixlib=rb-4.1.0&q=85",
+        "category": "sticker",
+        "description": "Botanical collage for stickers"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1740083652921-6ef7736d31eb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHx2aW50YWdlJTIwcG9zdGFnZSUyMHN0YW1wcyUyMGRyaWVkJTIwcHJlc3NlZCUyMGZsb3dlcnMlMjB3YXglMjBzZWFsJTIwc3RhbXAlMjB2aW50YWdlJTIwYm90YW5pY2FsJTIwaWxsdXN0cmF0aW9ufGVufDB8fHx8MTc2NjA4MTUwNXww&ixlib=rb-4.1.0&q=85",
+        "category": "ornament",
+        "description": "Vintage ornamental patterns"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add the Google Fonts import link to the <head> of public/index.html immediately.",
+    "2. CONFIGURE TAILWIND: Update tailwind.config.js with the 'vintage' color palette and font families.",
+    "3. GLOBAL CSS: Add a global style to 'index.css' that applies the paper texture to the body background with a multiply blend mode.",
+    "4. SHADCN OVERRIDES: When using Shadcn components (Cards, Dialogs), override their default white background with 'bg-vintage-paper-light' and add 'border-vintage-ink/20'.",
+    "5. INTERACTION: All buttons should have a subtle 'press' animation (scale-95) to feel tactile.",
+    "6. DATA-TESTID: Ensure every interactive element has a data-testid attribute."
+  ],
+  "universal_guidelines": {
+    "do_not": [
+      "Do not use pure black (#000000). Use the 'Ink' color (#2C1A1D).",
+      "Do not use default system fonts.",
+      "Do not use flat, bright colors (cyan, magenta).",
+      "Do not use 'Inter' font."
+    ],
+    "do": [
+      "Use generous padding (p-8, p-12) to simulate the margins of a book.",
+      "Center align headings like a book title.",
+      "Use 'mix-blend-mode: multiply' for images to make them look printed on the paper."
+    ]
+  }
+}
