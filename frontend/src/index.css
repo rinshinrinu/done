@@ -15,11 +15,11 @@ body {
 
 @layer base {
     :root {
-        --background: 32 25 23;
-        --foreground: 242 234 223;
-        --card: 242 234 223;
+        --background: 242 234 223;
+        --foreground: 44 26 29;
+        --card: 255 252 245;
         --card-foreground: 44 26 29;
-        --popover: 242 234 223;
+        --popover: 255 252 245;
         --popover-foreground: 44 26 29;
         --primary: 44 26 29;
         --primary-foreground: 242 234 223;
